@@ -20,14 +20,17 @@ HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 | **Diagramm** | Wachstumskurven aller Szenarien und der Einzahlungen; Antippen zeigt die Werte des jeweiligen Jahres. |
 | **Entnahmephase** | Nachhaltige Entnahme (3 / 3,5 / 4 %) und Reichweite einer gewünschten Entnahme – beides in heutiger Kaufkraft. |
 | **Altersvorsorgedepot** | Zulagen nach geltendem Recht ab 2027, Vergleich mit freiem ETF-Depot, Kostengrenze, bis zu der sich das AV-Depot lohnt, und zusätzliche Steuererstattung. |
+| **Druckansicht** | Ergebnisbericht für A4 oder PDF: Eingaben als Werte, Diagramm, alle Ergebnisse und Rechenannahmen, mit Datum der Berechnung. |
 
 ---
 
 ## Bedienung
 
 Werte eintragen, Schieberegler bewegen oder Schalter antippen – alle Ergebnisse
-aktualisieren sich sofort. Sämtliche Berechnungen laufen ausschließlich im
-Browser; Eingaben werden weder gespeichert noch übertragen.
+aktualisieren sich sofort. „Drucken / als PDF“ öffnet den Druckdialog des
+Browsers; dort lässt sich der Bericht auch als PDF sichern. Sämtliche
+Berechnungen laufen ausschließlich im Browser; Eingaben werden weder
+gespeichert noch übertragen.
 
 ---
 
