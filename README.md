@@ -20,17 +20,23 @@ HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 | **Diagramm** | Wachstumskurven aller Szenarien und der Einzahlungen; Antippen zeigt die Werte des jeweiligen Jahres. |
 | **Entnahmephase** | Nachhaltige Entnahme (3 / 3,5 / 4 %) und Reichweite einer gewünschten Entnahme – beides in heutiger Kaufkraft. |
 | **Altersvorsorgedepot** | Zulagen nach geltendem Recht ab 2027, Vergleich mit freiem ETF-Depot, Kostengrenze, bis zu der sich das AV-Depot lohnt, und zusätzliche Steuererstattung. |
-| **Druckansicht** | Ergebnisbericht für A4 oder PDF: Eingaben als Werte, Diagramm, alle Ergebnisse und Rechenannahmen, mit Datum der Berechnung. |
+| **Druckansicht** | Ergebnisbericht für A4 oder PDF: Eingaben als Werte, Diagramm, alle Ergebnisse und Rechenannahmen, mit Datum der Berechnung – immer in der hellen Darstellung. |
+| **Teilen** | Link mit allen Eingaben, etwa um eine Rechnung weiterzugeben oder später wieder aufzurufen. |
+| **Darstellung** | Hell- und Dunkelmodus „Kartentisch bei Nacht“; folgt der Geräteeinstellung, im Zahnrad umschaltbar. |
 
 ---
 
 ## Bedienung
 
 Werte eintragen, Schieberegler bewegen oder Schalter antippen – alle Ergebnisse
-aktualisieren sich sofort. „Drucken / als PDF“ öffnet den Druckdialog des
-Browsers; dort lässt sich der Bericht auch als PDF sichern. Sämtliche
-Berechnungen laufen ausschließlich im Browser; Eingaben werden weder
-gespeichert noch übertragen.
+aktualisieren sich sofort. Beim Verlassen eines Feldes werden große Zahlen mit
+Tausenderpunkten dargestellt (150000 → 150.000). „Drucken / als PDF“ öffnet
+den Druckdialog des Browsers; dort lässt sich der Bericht auch als PDF sichern.
+„Teilen“ erzeugt einen Link mit den Eingaben hinter „#“ – dieser Teil wird
+nicht an einen Server übertragen; wer den Link erhält, sieht die Werte. Das
+Zahnrad oben rechts wechselt zwischen Auto, Tag und Nacht; die Wahl wird nicht
+gespeichert. Sämtliche Berechnungen laufen ausschließlich im Browser; Eingaben
+werden weder gespeichert noch übertragen.
 
 ---
 
@@ -67,6 +73,9 @@ Sequenzrisiko aus.
 - Eine einzige HTML-Datei, reines HTML/CSS/JavaScript, keine Frameworks.
 - Diagramm als selbst erzeugtes Inline-SVG; vollständig offline lauffähig.
 - Keine Cookies, keine Speicherung auf dem Gerät, kein Tracking.
+- Strenge Content Security Policy: Die Seite darf nichts von außen nachladen.
+- Hell- und Dunkelmodus (folgt der Geräteeinstellung, im Zahnrad umschaltbar).
+- Web-App-Manifest für die App-Ansicht nach „Zum Home-Bildschirm“.
 - `index.html` ist minifiziert.
 
 ---
